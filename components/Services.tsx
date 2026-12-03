@@ -5,23 +5,23 @@ import { MonitorSmartphone, Workflow, BrainCircuit } from "lucide-react";
 
 const services = [
   {
+    title: "CRM Implementation & Automation",
+    description:
+      "Building and configuring CRM systems that help businesses organize leads, manage customer relationships, track opportunities, and automate follow-ups throughout the customer journey.",
+    tools: "GoHighLevel · Pipelines · Funnels · Calendars · Forms",
+    icon: <Workflow className="text-cyan-400" size={32} />,
+  },
+  {
     title: "AI & Business Automation",
     description:
-      "Designing intelligent workflows that use AI to automate repetitive processes, handle business tasks, and improve operational efficiency.",
+      "Designing intelligent workflows that connect business applications, automate repetitive tasks, and use AI to handle processes such as lead classification, data processing, and customer communication.",
     tools: "n8n · Make · Zapier · Gemini · OpenAI · Claude",
     icon: <BrainCircuit className="text-blue-400" size={32} />,
   },
   {
-    title: "CRM & Automation",
-    description:
-      "Connecting CRMs, forms, communication tools, and business apps to automate lead management, follow-ups, customer workflows, and data synchronization.",
-    tools: "GoHighLevel",
-    icon: <Workflow className="text-brand" size={32} />,
-  },
-  {
     title: "Full-Stack Development",
     description:
-      "Building responsive and scalable web applications, from modern user interfaces to APIs, databases, and third-party integrations.",
+      "Developing responsive web applications and custom integrations that extend business capabilities, connect different systems, and solve specific operational needs.",
     tools: "React · Next.js · TypeScript · Node.js · Python · Supabase",
     icon: <MonitorSmartphone className="text-cyan-400" size={32} />,
   },
@@ -48,8 +48,7 @@ export default function Services() {
           </h2>
 
           <p className="text-neutral-400 max-w-2xl mx-auto text-lg">
-            I build intelligent automations and modern software that help
-            businesses work smarter and scale efficiently.
+            I help businesses streamline operations, capture more leads, and work smarter through CRM implementation, intelligent automation, and custom software solutions.
           </p>
         </motion.div>
 
