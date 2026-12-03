@@ -22,24 +22,37 @@ export default function About() {
         </motion.div>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-12">
+          
           {/* Main Story Column */}
           <motion.div 
             initial={{ opacity: 0, x: -20 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: false }}
             transition={{ duration: 0.5, delay: 0.2 }}
-            className="md:col-span-2 space-y-6 text-neutral-400  leading-relaxed text-lg"
+            className="md:col-span-2 space-y-6 text-neutral-400 leading-relaxed text-lg"
           >
             <p>
-              I&apos;m currently pursuing my B.S. in Computer Science at the University of Science and Technology of Southern Philippines (2023–Present), focused on AI Automation and building systems that help businesses work more efficiently.
+              I&apos;m currently pursuing a B.S. in Computer Science at the University of Science and Technology of Southern Philippines (USTP). My background in technology has shaped my interest in building practical solutions that help businesses operatemore efficiently.
             </p>
+
             <p>
-              I started in the data layer of AI, working for over a year as a Data Annotator on 3D LiDAR datasets for autonomous driving. This gave me practical insight into how AI models learn from real-world data and how structured, accurate data supports intelligent systems.
+              I started my professional journey in AI data annotation,
+              working with 3D LiDAR datasets for autonomous driving.
+              This experience gave me an understanding of how AI systems
+              rely on structured, accurate data to perform effectively.
             </p>
+
             <p>
-             Now, I focus on designing and building business automations—from lead management and CRM workflows to AI-powered processes and integrations. I use tools like n8n, GoHighLevel, Zapier, and Make, while leveraging my full-stack development skills when a solution requires custom applications, APIs, or integrations.
+              Today, I focus on CRM implementation and AI-powered business
+              automation. I build CRM systems, conversion-focused funnels,
+              and intelligent workflows that help businesses capture and
+              manage leads, streamline operations, and reduce repetitive
+              tasks. I work with platforms like GoHighLevel, n8n, Zapier,
+              and Make, while drawing on my full-stack development
+              background when custom applications or integrations are needed.
             </p>
           </motion.div>
+
 
           {/* Quick Facts Column */}
           <motion.div 
