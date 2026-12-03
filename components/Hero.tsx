@@ -70,15 +70,14 @@ export default function Hero() {
             variants={itemVariants}
             className="text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight mb-8 bg-gradient-to-r from-blue-500 to-cyan-400 bg-clip-text text-transparent"
           >
-            CRM &<br className="hidden md:block" /> AI Automation Specialist.
+            CRM & AI Automation<br className="hidden md:block" /> Specialist.
           </motion.h2>
           
           <motion.p 
             variants={itemVariants}
             className="text-lg text-neutral-400 mb-10 max-w-xl leading-relaxed"
           >
-            I build intelligent workflows, scalable web applications, and AI-powered 
-            solutions that save time and drive growth. Based in Cagayan de Oro City, Philippines.
+            I build CRM systems, conversion-focused funnels, and intelligent automations that help businesses capture leads, streamline operations, and grow. Based in Cagayan de Oro City, Philippines.
           </motion.p>
 
           <motion.div 
