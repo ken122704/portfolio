@@ -393,6 +393,12 @@ export default function Projects() {
 
   const aiProjects: Project[] = [
     {
+    title: "DriveLocal Car Rentals",
+    description: "Managing rental bookings, customer inquiries, and vehicle reservations manually can lead to missed follow-ups, scheduling conflicts, and poor customer communication. An end-to-end GoHighLevel system was built for DriveLocal Car Rentals, connecting booking funnels, calendars, payment processes, and CRM pipelines. Automated workflows handle booking confirmations, pickup and return reminders, cancellations, and rescheduling requests — helping streamline rental operations and keep customer bookings organized.",
+    tool: ["GoHighLevel", "CRM", "Funnels", "Calendars", "Workflows", "Pipelines", "Payment Integration", "Custom Domains", "Business Email"],
+    image: "DriveLocalMockUp.png"
+    }, 
+    {
       title: "Automated Lead Capture & AI Classification",
       description: "Sales teams waste hours on manual data entry, duplicate records, and delayed lead visibility. An end-to-end n8n automation was built to capture, deduplicate, and AI-classify leads in real time — automatically logging to Google Sheets, sending instant email replies, and notifying the team on Slack with priority scoring powered by Google Gemini.",
       tool: ["n8n", "Jotform", "Google Sheets", "Google Gemini", "Gmail", "Slack"],
