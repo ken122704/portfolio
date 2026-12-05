@@ -3,7 +3,7 @@
 import React, { useRef, useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { ExternalLink, Bot, ArrowRight, Maximize, X } from 'lucide-react';
-import { FaGithub } from 'react-icons/fa';
+import { FaGithub, FaYoutube } from 'react-icons/fa';
 
 interface Project {
   title: string;
@@ -13,6 +13,7 @@ interface Project {
   type?: string;
   tool?: string[];
   githubLink?: string;
+  demoLink?: string;
   liveLink?: string;
   category?: string; 
 }
@@ -265,9 +266,9 @@ function ProjectCarousel({
                 ) : (
                   <>
                     <div className="absolute top-4 left-4 flex gap-2 z-10">
-                      {project.githubLink && (
-                        <a href={project.githubLink} target="_blank" rel="noopener noreferrer" onClick={(e) => e.stopPropagation()} className="w-8 h-8 bg-neutral-950/80 backdrop-blur-md rounded-full flex items-center justify-center border border-neutral-800 text-neutral-400 hover:text-white transition-colors">
-                          <FaGithub size={14} />
+                      {project.demoLink && (
+                        <a href={project.demoLink} target="_blank" rel="noopener noreferrer" onClick={(e) => e.stopPropagation()} className="w-8 h-8 bg-neutral-950/80 backdrop-blur-md rounded-full flex items-center justify-center border border-neutral-800 text-neutral-400 hover:text-white transition-colors">
+                          <FaYoutube size={14} />
                         </a>
                       )}
                       {project.liveLink && (
@@ -393,70 +394,92 @@ export default function Projects() {
 
   const aiProjects: Project[] = [
     {
-    title: "DriveLocal Car Rentals",
-    description: "Managing rental bookings, customer inquiries, and vehicle reservations manually can lead to missed follow-ups, scheduling conflicts, and poor customer communication. An end-to-end GoHighLevel system was built for DriveLocal Car Rentals, connecting booking funnels, calendars, payment processes, and CRM pipelines. Automated workflows handle booking confirmations, pickup and return reminders, cancellations, and rescheduling requests — helping streamline rental operations and keep customer bookings organized.",
-    tool: ["GoHighLevel", "CRM", "Funnels", "Calendars", "Workflows", "Pipelines", "Payment Integration", "Custom Domains", "Business Email"],
-    image: "DriveLocalMockUp.png"
+      title: "DriveLocal Car Rentals",
+      description: "Managing rental bookings, customer inquiries, and vehicle reservations manually can lead to missed follow-ups, scheduling conflicts, and poor customer communication. An end-to-end GoHighLevel system was built for DriveLocal Car Rentals, connecting booking funnels, calendars, payment processes, and CRM pipelines. Automated workflows handle booking confirmations, pickup and return reminders, cancellations, and rescheduling requests — helping streamline rental operations and keep customer bookings organized.",
+      tool: ["GoHighLevel", "CRM", "Funnels", "Calendars", "Workflows", "Pipelines", "Payment Integration", "Custom Domains", "Business Email"],
+      image: "DriveLocalMockUp.png",
+      demoLink: "https://www.loom.com/share/3808f852ed76412299282d39e7ff7c2a",
+      liveLink: "https://drivelocal.nekkentech.com/landing-page"
     }, 
     {
       title: "Automated Lead Capture & AI Classification",
       description: "Sales teams waste hours on manual data entry, duplicate records, and delayed lead visibility. An end-to-end n8n automation was built to capture, deduplicate, and AI-classify leads in real time — automatically logging to Google Sheets, sending instant email replies, and notifying the team on Slack with priority scoring powered by Google Gemini.",
       tool: ["n8n", "Jotform", "Google Sheets", "Google Gemini", "Gmail", "Slack"],
-      image: "Automated Lead Capture AI Classification.png"
+      image: "Automated Lead Capture AI Classification.png",
+      demoLink: "",
+      liveLink: ""
     },
     {
       title: "Automated Leads Enrichment",
       description: "Sales teams lose high-value prospects due to slow, manual lead processing. An end-to-end Zapier automation was built to capture, enrich, and prioritize leads, accelerating routing so sales can instantly engage high-value opportunities.",
       tool: ["Zapier", "Apollo", "Slack", "Google Sheets", "Gmail"],
-      image: "Automated Leads Enrichment.png"
+      image: "Automated Leads Enrichment.png",
+      demoLink: "",
+      liveLink: ""
     },
     {
       title: "AI Voice Receptionist",
       description: "Businesses miss critical calls during off-hours due to expensive 24/7 staffing requirements. A conversational AI voice agent built in n8n handles inbound and outbound calls, capturing 100% of phone leads round-the-clock while reducing operational costs.",
       tool: ["n8n", "Google Calendar", "Airtable", "VAPI"],
-      image: "AI Voice Receptionist.png"
+      image: "AI Voice Receptionist.png",
+      demoLink: "",
+      liveLink: ""
     },
     {
       title: "Automated Financial Reporting",
       description: "Manually transferring accounting data to task managers is slow and error-prone. A secure Make pipeline syncing Xero financial ledgers directly into Asana eliminates manual entry errors and speeds up financial reporting.",
       tool: ["Make", "Xero", "Asana", "Google Sheets"],
-      image: "Automated Financial Reporting Xero-to-Asana Ledger Integration.png"
+      image: "Automated Financial Reporting Xero-to-Asana Ledger Integration.png",
+      demoLink: "",
+      liveLink: ""
     },
     {
       title: "Asana CRM Automation",
       description: "Fragmented pipelines cause dropped leads when data is manually copied. A Zapier workflow was created to sync incoming leads and generate Asana tasks, ensuring zero leads slip through the cracks due to administrative oversight.",
       tool: ["Zapier", "Asana", "Google Drive", "Gmail"],
-      image: "AI-Powered Asana CRM Automation.png"
+      image: "AI-Powered Asana CRM Automation.png",
+      demoLink: "",
+      liveLink: ""
     },
     {
       title: "AI Facebook Chatbot",
       description: "Scaling social media support manually leads to delayed customer responses. An n8n chatbot was built to handle tier-1 support and capture Facebook leads, providing instant responses while freeing human agents for complex issues.",
       tool: ["n8n", "Facebook Graph API", "Openrouter"],
-      image: "AI Facebook Chatbot.png"
+      image: "AI Facebook Chatbot.png",
+      demoLink: "",
+      liveLink: ""
     },
     {
       title: "AI-Powered Gmail Attachment Organizer",
       description: "Professionals waste hours manually downloading and filing email attachments. A Make automation powered by AI routes and organizes incoming files, reclaiming weekly administrative time and creating a searchable digital filing system.",
       tool: ["Make", "Gmail", "Google Drive", "Gemini AI", "Google Sheets"],
-      image: "AI-Powered Gmail Attachment Organizer.png"
+      image: "AI-Powered Gmail Attachment Organizer.png",
+      demoLink: "",
+      liveLink: ""
     },
     {
       title: "AI Jobs Scraper",
       description: "Job seekers spend hours manually filtering irrelevant job postings. An n8n scraper extracts and AI-scores listings, automating the job hunt by delivering curated and relevant opportunities.",
       tool: ["n8n"],
-      image: "AI Jobs Scraper.png"
+      image: "AI Jobs Scraper.png",
+      demoLink: "",
+      liveLink: ""
     },
     {
       title: "Video-to-Social Content",
       description: "Repurposing long-form videos for social media requires tedious manual editing. A Zapier workflow automatically slices and formats videos into shorts, scaling content creation with minimal manual intervention.",
       tool: ["Zapier", "AI by Zapier", "Facebook Graph API", "LinkedIn API"],
-      image: "AI-Powered Video-to-Social Content Automation.png"
+      image: "AI-Powered Video-to-Social Content Automation.png",
+      demoLink: "",
+      liveLink: ""
     },
     {
       title: "AI ASMR Video Generator",
       description: "Producing daily niche video content requires massive repetitive effort. An autonomous n8n pipeline generates, renders, and cross-posts videos, operating a fully automated media channel that replaces manual production.",
       tool: ["n8n","Openrouter", "AI Video Generation API", "JWT Authentication", "YouTube API", "Facebook Graph API"],
-      image: "AI ASMR Generator.png"
+      image: "AI ASMR Generator.png",
+      demoLink: "",
+      liveLink: ""
     }
   ];
 
@@ -575,9 +598,14 @@ export default function Projects() {
                         <FaGithub size={16} /> Code
                       </a>
                     )}
+                    {selectedProject.demoLink && (
+                      <a href={selectedProject.demoLink} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 px-4 py-2 bg-neutral-900 hover:bg-neutral-800 border border-neutral-700 rounded-lg text-sm font-medium text-white transition-colors">
+                        <FaYoutube size={16} /> Demo
+                      </a>
+                    )}
                     {selectedProject.liveLink && (
                       <a href={selectedProject.liveLink} target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 px-4 py-2 bg-white hover:bg-neutral-200 text-black rounded-lg text-sm font-medium transition-colors">
-                        <ExternalLink size={16} /> Live App
+                        <ExternalLink size={16} /> {selectedProject.category === "AI" ? "Live Link" : "Live App"}
                       </a>
                     )}
                   </div>
